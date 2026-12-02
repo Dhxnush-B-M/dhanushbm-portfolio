@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ddBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <radialGradient id="ddGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 225) rotate(90) scale(190 300)">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ddBg)" />
+  <rect width="800" height="450" fill="url(#ddGlow)" />
+  <rect x="140" y="78" width="520" height="294" rx="20" fill="#09090b" fill-opacity="0.7" stroke="#1e3a8a" stroke-width="2" />
+  <circle cx="172" cy="106" r="5" fill="#3f3f46" />
+  <circle cx="190" cy="106" r="5" fill="#3f3f46" />
+  <circle cx="208" cy="106" r="5" fill="#3f3f46" />
+  <line x1="140" y1="130" x2="660" y2="130" stroke="#1e293b" stroke-width="1.5" />
+  <circle cx="400" cy="242" r="54" fill="#1d4ed8" fill-opacity="0.22" stroke="#3b82f6" stroke-width="2" />
+  <path d="M388 220L424 242L388 264V220Z" fill="#60a5fa" />
+  <path d="M248 226L224 242L248 258" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M552 226L576 242L552 258" stroke="#93c5fd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="308" y="324" width="184" height="10" rx="5" fill="#1e3a8a" />
+  <rect x="308" y="324" width="112" height="10" rx="5" fill="#3b82f6" />
+</svg>
